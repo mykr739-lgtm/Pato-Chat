@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>چت پتو</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+</head>
+
+<body>
+
+<!-- 🔐 ورود -->
+<div id="login">
+    <h2>ورود به چت پتو</h2>
+    <input id="pass" type="password" placeholder="رمز ورود">
+    <button onclick="login()">ورود</button>
+    <p id="msg"></p>
+</div>
+
+<!-- 💬 چت -->
+<div id="chatPage" style="display: none;">
+    <header>چت پتو</header>
+    <div id="messages"></div>
+    <footer>
+        <input id="text" placeholder="پیام بنویس...">
+        <button onclick="send()">ارسال</button>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
